@@ -22,6 +22,7 @@ Installed as a local Pi package at `~/agent-skills`. Run `/reload` in an existin
 | `/prototype` | Explore logic/state or alternative UI designs |
 | `/setup` | Configure the current project's tracker and domain documentation |
 | `/diagnosing-bugs` | Diagnose with a tight, reproducible feedback loop |
+| `/drive-firefox` | Drive a local Firefox window on X11 to reproduce and measure UI issues |
 | `/handoff` | Save a handoff for another session |
 
 Arguments work normally, for example:
